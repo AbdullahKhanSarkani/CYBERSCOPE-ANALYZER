@@ -1,0 +1,1 @@
+"""CYBERSCOPE automated test suite."""

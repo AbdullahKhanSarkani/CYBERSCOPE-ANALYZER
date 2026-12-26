@@ -1,0 +1,5 @@
+2026-12-26T00:24:36+0500 | INFO | AUTH_APPROVED | target=http://127.0.0.1:60379 | profile=Full Security Assessment | analyst=pytest-suite | note=Local unit test fixture
+2026-12-26T00:27:52+0500 | INFO | AUTH_APPROVED | target=http://127.0.0.1:58237 | profile=Full Security Assessment | analyst=Master's Demo Analyst | note=Authorized Localhost Verification Lab
+2026-12-26T00:29:57+0500 | INFO | AUTH_DENIED | target=127.0.0.1 | profile=Website Analyzer | analyst=API Analyst | note=BLOCKED: Target '127.0.0.1' resolves to a private, loopback, or reserved network address. Scanning internal networks is blocked by default. Enable 'Authorized Lab Mode' in Settings if this is an explicitly authorized local test environment.
+2026-12-26T00:30:45+0500 | INFO | AUTH_APPROVED | target=http://127.0.0.1:64587 | profile=Full Security Assessment | analyst=Master's Demo Analyst | note=Authorized Localhost Verification Lab
+2026-12-26T00:32:34+0500 | INFO | AUTH_APPROVED | target=http://127.0.0.1:58829 | profile=Full Security Assessment | analyst=Master's Demo Analyst | note=Authorized Localhost Verification Lab
